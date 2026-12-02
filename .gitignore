@@ -1,0 +1,5 @@
+# Do not commit unminified source or local test logs; keep repo snapshot <= 8192 bytes
+engine_src.py
+__pycache__/
+*.log
+*.tar.gz
